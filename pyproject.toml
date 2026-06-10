@@ -1,0 +1,18 @@
+[project]
+name = "backrooms-rl"
+version = "0.1.0"
+description = "RL speedrun agent for UNMARKED TAPE (the backrooms game) via PufferLib"
+requires-python = ">=3.11"
+dependencies = [
+    "pufferlib>=3.0",
+    "numpy>=1.26",
+    "torch>=2.4",
+    "pytest>=9.0.3",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/backrooms_rl"]
